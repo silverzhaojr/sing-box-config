@@ -196,92 +196,92 @@
         "type": "remote",
         "tag": "geoip-cn",
         "format": "binary",
-        "url": "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs",
-        "update_interval": "720h0m0s"
+        "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/cn.srs",
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geosite-telegram",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geoip-telegram",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/telegram.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geosite-category-media",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-porn.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geosite-docker",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-docker.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geosite-imgur",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-imgur.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geosite-youtube",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-youtube.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geosite-googlefcm",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-googlefcm.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geosite-google",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geoip-google",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/google.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geosite-geolocation-!cn",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-!cn.srs",
-        "update_interval": "168h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geoip-cloudflare",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/cloudflare.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "remote",
         "tag": "geoip-cloudfront",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/cloudfront.srs",
-        "update_interval": "720h0m0s"
+        "update_interval": "3d"
       },
       {
         "type": "inline",

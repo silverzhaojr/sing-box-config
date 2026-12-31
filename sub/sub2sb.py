@@ -1,4 +1,4 @@
-#!/opt/homebrew/bin/python3.14
+#!/opt/homebrew/bin/python3
 
 """Convert proxy subscriptions into sing-box outbounds with per-country and predefined groups."""
 
@@ -413,7 +413,9 @@ def assemble_groups(group_specs, generated, nodes, urltest_defaults):
     # A [[groups]] entry of only {expand = "{countries}"} splices those groups in at that
     # position; anything referenced in members is expanded via placeholders; whatever is not
     # placed by a marker is appended at the end, so the output stays complete.
-    placeholders = {name: [g["tag"] for g in groups] for name, groups in generated.items()}
+    placeholders = {
+        name: [g["tag"] for g in groups] for name, groups in generated.items()
+    }
     groups = []
     placed = set()
     for spec in group_specs:

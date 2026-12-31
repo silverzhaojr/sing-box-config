@@ -53,7 +53,8 @@ DIRECT_IP=$SB_DIR/direct_ip
 # Destinations in this rule-set bypass sing-box entirely. Same data as config.json's geoip-cn,
 # so the firewall and the DNS rules agree on what a China IP is.
 CN_SRS=$SB_DIR/geoip-cn.srs
-CN_SRS_URL=https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs
+# CN_SRS_URL=https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs
+CN_SRS_URL=https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/cn.srs
 
 RESERVED_IPV4="0.0.0.0/8 10.0.0.0/8 100.64.0.0/10 127.0.0.0/8 169.254.0.0/16 172.16.0.0/12 192.168.0.0/16 224.0.0.0/4 240.0.0.0/4"
 RESERVED_IPV6="::/128 ::1/128 ::ffff:0:0/96 64:ff9b::/96 100::/64 2001::/32 2001:20::/28 2001:db8::/32 2002::/16 fc00::/7 fe80::/10 ff00::/8"
